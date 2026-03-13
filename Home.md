@@ -317,5 +317,6 @@ A: See the [Maintenance & Site Changes](#maintenance--site-changes) section. Usu
 
 **Q: Why emojis in a terminal tool?**  
 A: Because it's a terminal app for watching anime at 2AM — not a NASA mission control system. Emojis serve a real purpose though: `✅` `❌` `⚠️` tell you status faster than reading "SUCCESS" or "ERROR", and `📄` `🚀` `📡` let you scan logs instantly without reading every word. They are just Unicode — every modern terminal supports them with zero overhead. The tool is supposed to be fun to use. You are watching anime, not filing taxes.
+
 ---
 
