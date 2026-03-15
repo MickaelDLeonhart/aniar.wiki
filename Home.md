@@ -78,11 +78,9 @@ aniar
 
 # Search directly
 aniar "detective conan"
-aniar "ناروتو"
 
-# Arabic and English names both work
+# only English names work
 aniar "bleach"
-aniar "بليتش"
 ```
 
 ### Episode Navigation
@@ -115,7 +113,7 @@ aniar version               # Show version
 ### Examples
 
 ```bash
-aniar "ون بيس"              # Search One Piece
+aniar "One piece"           # Search One Piece
 aniar continue "conan"      # Continue Detective Conan
 aniar direct "https://..."  # Play direct link
 aniar history               # See what you watched
