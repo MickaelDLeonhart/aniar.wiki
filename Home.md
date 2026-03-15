@@ -561,9 +561,6 @@ A: See the [[Maintenance & Site Changes](https://claude.ai/chat/e49be70f-fd02-47
 **Q: Why emojis in a terminal tool?**  
 A: Because it's a terminal app for watching anime at 2AM — not a NASA mission control system. Emojis serve a real purpose though: `✅` `❌` `⚠️` tell you status faster than reading "SUCCESS" or "ERROR", and `📄` `🚀` `📡` let you scan logs instantly without reading every word. They are just Unicode — every modern terminal supports them with zero overhead. The tool is supposed to be fun to use. You are watching anime, not filing taxes.
 
-**Q: Is it AI generated?**  
-A: The ideas, the bugs, the debugging sessions, the curl commands, and the "why does this only return 48 episodes" headaches were all very human. AI was a pair programmer — it suggested code, but every decision of what to keep, what to test, and what actually works was validated by a real person on a real terminal. Just like using Stack Overflow doesn't make your project "Stack Overflow generated". The tool works, and that's what matters.
-
 ---
 
 *Enjoy your Anime*
