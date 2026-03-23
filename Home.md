@@ -1,6 +1,6 @@
 # aniar Wiki
 
-> **Arabic Anime Streaming Tool** — A bash script that searches, scrapes, streams, and downloads Arabic-dubbed anime directly from the terminal.
+> **Arabic Anime Streaming Tool** — A bash script that searches, scrapes, streams, and downloads Arabic-subbed anime directly from the terminal.
 
 ---
 
@@ -30,7 +30,7 @@
 - Arrow key navigation between episode pages in fzf
 - Auto-play next episode after current one ends
 - Download single episodes or full series
-- OVA and special episode detection
+- OVA , movies and special episode detection
 - Smart caching — pages load once, then instantly
 - Watch history tracking
 - Prioritizes fast sources (upload.is first)
